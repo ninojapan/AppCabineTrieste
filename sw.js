@@ -1,4 +1,4 @@
-const CACHE='cabine-trieste-v4';
+const CACHE='cabine-trieste-v5';
 const FILES=['./','./index.html','./manifest.webmanifest','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-512.png','./icons/apple-touch-icon.png'];
 // precache scavalcando la cache HTTP del browser (GitHub Pages tiene i file 10 minuti): mai una pagina vecchia in una versione nuova
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()));});
