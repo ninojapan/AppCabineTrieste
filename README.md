@@ -13,6 +13,10 @@ Funziona anche senza rete dopo la prima apertura.
 ## Dati
 
 In questo sito c'è solo il programma: **nessun dato del personale**.
-I dati si caricano sul dispositivo dal file JSON esportato dall'app del computer
-(GESTIONE DATI > Importa dati) e restano solo su quel dispositivo.
-Per riportarli sul computer: in alto "DA ESPORTARE" oppure GESTIONE DATI > Esporta file JSON.
+
+**Dati condivisi su Google Drive** (GESTIONE DATI > Dati condivisi su Google Drive):
+ognuno accede con il proprio account Google e l'app usa solo il file dati condiviso.
+All'apertura, se i dati di Drive e del dispositivo sono diversi, l'app chiede quale versione usare;
+senza rete lavora con gli ultimi dati del dispositivo e invia le modifiche quando la rete torna.
+
+In alternativa, senza Drive: GESTIONE DATI > Importa dati / Esporta file JSON.
