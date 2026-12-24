@@ -1193,7 +1193,7 @@ const {
   RefreshCw
 } = Icons;
 const generateId = () => Math.random().toString(36).substring(2, 9);
-const APP_VERSION = 'v2';
+const APP_VERSION = 'v3';
 const IS_IOS = /iP(ad|hone|od)/.test(navigator.userAgent) || navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
 const COMPACT_QUERY = '(max-width: 1023px)';
 const useCompact = () => {
@@ -6927,9 +6927,9 @@ const MobileDrawer = ({
   }, children));
 };
 const DRIVE_CONFIG = {
-  clientId: '334672875132-m6qe4llv7v44fv84insqiaunb9dtfgmt.apps.googleusercontent.com',
+  clientId: '95944904769-2clf08lh1kbf209jlkodrnjrsp4ojakt.apps.googleusercontent.com',
   apiKey: 'AIzaSyDetAsN0tr5N4p-Vp-AVemiWv_w9KOQ-j4',
-  appId: '334672875132',
+  appId: '95944904769',
   fileName: 'Nave_Trieste_cabine.json'
 };
 const DRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.file';
@@ -10691,7 +10691,7 @@ root.render(React.createElement(App, null));
 </div>
 <script>
 (function(){
-  var V='cabine-trieste-v2';
+  var V='cabine-trieste-v3';
   if(!('serviceWorker' in navigator) || !(location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1')) return;
   var bar=document.getElementById('upd');
   document.getElementById('updBtn').onclick=function(){ location.reload(); };
